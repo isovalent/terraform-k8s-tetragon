@@ -23,5 +23,3 @@ module "tetragon" {
   extra_provisioner_environment_variables = local.extra_provisioner_environment_variables
 }
 ```
-
-## Terraform Module Doc
