@@ -5,7 +5,7 @@ An opinionated Terraform module that can be used to install and manage Tetragon 
 ## Example Usage
 ```hcl
 module "tetragon" {
-  source = "git::ssh://git@github.com/isovalent/terraform-k8s-tetragon.git?ref=<release-tag>"
+  source = "git::https://github.com/isovalent/terraform-k8s-tetragon.git?ref=<release-tag>"
 
   # Wait until Cilium CNI is done.
   depends_on = [
@@ -37,7 +37,7 @@ module "tetragon" {
 
 | Name | Version |
 |------|---------|
-| <a name="provider_null"></a> [null](#provider\_null) | >= 3.1.1 |
+| <a name="provider_null"></a> [null](#provider\_null) | 3.3.2 |
 
 ### Modules
 
